@@ -1,0 +1,21 @@
+{
+  "name": "DailyXP",
+  "short_name": "DailyXP",
+  "description": "Plan your life and gain XP by managing your tasks.",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6d28d9",
+  "background_color": "#f1f5f9"
+}
